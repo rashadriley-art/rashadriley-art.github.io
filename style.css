@@ -42,12 +42,12 @@ h2 {
   font-weight: 900;
   letter-spacing: -0.04em;
   text-transform: uppercase;
-  color: #000;
+  color: #06f4e4;
 }
 
 .content > p {
   margin: 0;
-  color: #999;
+  color: #06f1f5;
   font-size: 0.9rem;
   text-transform: uppercase;
   letter-spacing: 0.15em;
@@ -65,7 +65,7 @@ h2 {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.2em;
-  color: #aaa;
+  color:  #08f6f2;
 }
 
 #interests ul {
